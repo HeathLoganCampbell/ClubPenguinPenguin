@@ -12,10 +12,10 @@ Choose a color, switch between standing and sitting, and drag to rotate the peng
 
 ## Render in Blender
 
-1. Open **Penguin Wardrobe.blend** in Blender. Tested with Blender 3.6.5.
+1. Open [Penguin Wardrobe.blend](Penguin%20Wardrobe.blend) in Blender. Tested with Blender 3.6.5.
 2. Select **WARDROBE**, press **N** in the viewport and open **Item → Properties**.
 3. Set **Penguin color** to 1–29 or choose 0 for a custom color. The **Start here** text in Blender lists the colors.
-4. Pick clothing, choose one of 13 poses from the scene menu and press **F12** for a 400 × 400 sprite.
+4. Pick clothing, choose one of 13 wardrobe poses from the scene menu and press **F12** for a 400 × 400 sprite.
 
 The wardrobe opens with the party hat and black hoodie. For Rockhopper, turn off both the party and Santa hats, then enable the pirate hat, feather, eyebrows and beard individually.
 
@@ -23,14 +23,18 @@ The wardrobe opens with the party hat and black hoodie. For Rockhopper, turn off
 
 ![Ghost wearing each of the three hats](previews/ghost-hats.png)
 
-## Original models
+## Scene menu
 
-[Club Penguin](Club%20Penguin.blend) · [Rockhopper Classic](Rockhopper%20Classic.blend)
+All 37 scenes are in the same Blender file.
+
+- **01–13** share the wardrobe controls and color palette.
+- **Classic** contains 16 original scenes, including the clap, wave, waddle, wireframe and studio views.
+- **Rockhopper** contains eight original pirate poses. Select **ROCKHOPPER** to adjust these separately.
 
 <details>
 <summary>Original renders</summary>
 
-<imgwidth="1866" height="626" alt="Three views" src="https://github.com/user-attachments/assets/06bb28f8-c022-405d-bd3b-09c3c5ba68fd" />
+<img width="1866" height="626" alt="Three views" src="https://github.com/user-attachments/assets/06bb28f8-c022-405d-bd3b-09c3c5ba68fd" />
 
 <img width="1441" height="936" alt="image" src="https://github.com/user-attachments/assets/7e053df4-05c9-4cd7-9c7e-13fb8fe4750f" />
 
