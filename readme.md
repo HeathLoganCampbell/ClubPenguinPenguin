@@ -4,7 +4,9 @@
 
 ## Try the wardrobe
 
-[Download the project](https://github.com/HeathLoganCampbell/ClubPenguinPenguin/archive/refs/heads/main.zip) and unzip it. Open **Wardrobe.html** in a WebGL 2 browser. It works offline.
+**[Open the interactive 3D wardrobe](https://heathlogancampbell.com/ClubPenguinPenguin/)** in your browser.
+
+To use it offline, [download the project](https://github.com/HeathLoganCampbell/ClubPenguinPenguin/archive/refs/heads/main.zip) and unzip it. Open **Wardrobe.html** in a WebGL 2 browser.
 
 Choose a color, switch between standing and sitting, and drag to rotate the penguin. Save a transparent PNG from the current view.
 
